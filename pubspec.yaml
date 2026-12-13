@@ -13,7 +13,7 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_bloc: ^9.1.0
-  equatable: ^2.0.5
+  equatable: 3.0.0
   sqflite: ^2.2.8+4
   path: ^1.9.1
   uuid: ^4.7.0
